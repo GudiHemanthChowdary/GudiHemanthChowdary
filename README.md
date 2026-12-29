@@ -1,4 +1,4 @@
-# Hemanth Chowdary Gudi
+# Gudi Hemanth Chowdary
 
 Final-year BCA student (2027) at Mohan Babu University, Tirupati.
 
